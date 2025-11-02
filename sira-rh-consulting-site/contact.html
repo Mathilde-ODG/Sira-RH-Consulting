@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Sira RH Consulting</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Sira RH Consulting - logo" class="logo" />
+        <span class="brand-text">Sira RH Consulting</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <button id="nav-toggle-4" aria-expanded="false" aria-controls="nav-list-4">☰</button>
+        <ul id="nav-list-4">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch">
+        <button id="lang-fr-4" class="active">FR</button>
+        <button id="lang-en-4">EN</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <h1 data-i18n="contact.title">Contactez-nous</h1>
+        <p data-i18n="contact.intro">Pour toute demande d’information, de devis ou de collaboration, remplissez le formulaire ci-dessous.</p>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="row">
+            <label for="name" data-i18n="contact.form.name">Nom complet</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="row">
+            <label for="email" data-i18n="contact.form.email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="row">
+            <label for="phone" data-i18n="contact.form.phone">Téléphone</label>
+            <input id="phone" name="phone" type="tel" />
+          </div>
+          <div class="row">
+            <label for="message" data-i18n="contact.form.message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="center">
+            <button type="submit" class="btn primary" data-i18n="contact.form.send">Envoyer</button>
+          </div>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+        <div class="contact-info">
+          <h3 data-i18n="contact.infoTitle">Nos coordonnées</h3>
+          <p><strong>Adresse :</strong> Ouagadougou, Burkina Faso</p>
+          <p><strong>Téléphone :</strong> +226 76 42 87 94/ +226 73 38 43 10</p>
+          <p><strong>Email :</strong> <a href="mailto:sirarhhconsulting@gmail.com">sirarhhconsulting@gmail.com</a></p>
+        </div>
+        <div class="map">
+          <iframe title="Carte Sira RH Consulting" src="https://www.google.com/maps/embed?pb=!1m18..." loading="lazy" style="width:100%;height:300px;border:0;"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img src="assets/logo.jpg" alt="Sira RH Consulting logo" class="logo-small" />
+        <p>Sira RH Consulting — Le chemin de la performance humaine</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <p><strong>Tel :</strong> +226 76 42 87 94/ +226 73 38 43 10</p>
+        <p><strong>Email :</strong> <a href="mailto:sirarhhconsulting@gmail.com">sirarhhconsulting@gmail.com</a></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow">Suivez-nous</h4>
+        <p><a href="https://www.linkedin.com/company/sira-rh-consulting/" aria-label="LinkedIn">LinkedIn</a> • <a href="https://www.facebook.com/share/17fhQEy9sd/" aria-label="Facebook">Facebook</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">
+        <small>© <span id="year-4"></span> Sira RH Consulting — Tous droits réservés</small>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
